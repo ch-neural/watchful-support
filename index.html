@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Watchful Support</title>
+    <style>
+      :root {
+        --bg: #0b0f17;
+        --card: rgba(255, 255, 255, 0.06);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.68);
+        --accent: #f4b400;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #f7f8fb;
+          --card: #ffffff;
+          --text: #14171f;
+          --muted: #5a6472;
+          --accent: #b87900;
+          --border: rgba(20, 23, 31, 0.12);
+        }
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji",
+          "Segoe UI Emoji";
+        background: radial-gradient(1200px 600px at 50% -10%, rgba(244, 180, 0, 0.25), transparent 60%), var(--bg);
+        color: var(--text);
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 40px 18px 60px;
+      }
+      header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+      .brand {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, rgba(244, 180, 0, 1), rgba(244, 180, 0, 0.55));
+        box-shadow: 0 12px 30px rgba(244, 180, 0, 0.22);
+      }
+      h1 {
+        margin: 0;
+        font-size: 26px;
+        letter-spacing: -0.02em;
+      }
+      .sub {
+        margin: 4px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .pill {
+        border: 1px solid var(--border);
+        padding: 8px 10px;
+        border-radius: 999px;
+        color: var(--muted);
+        font-size: 12px;
+        white-space: nowrap;
+        background: rgba(255, 255, 255, 0.02);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      @media (min-width: 860px) {
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      .card {
+        border: 1px solid var(--border);
+        background: var(--card);
+        border-radius: 16px;
+        padding: 16px 16px 14px;
+      }
+      h2 {
+        margin: 0 0 8px;
+        font-size: 16px;
+        letter-spacing: -0.01em;
+      }
+      ul {
+        margin: 8px 0 0;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+      p {
+        margin: 8px 0 0;
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .footer {
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 0.95em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>Watchful Support</h1>
+            <div class="sub">Help, troubleshooting, and contact information.</div>
+          </div>
+        </div>
+        <div class="pill">Last updated: 2025-12-14</div>
+      </header>
+
+      <div class="grid">
+        <section class="card">
+          <h2>Contact</h2>
+          <p>
+            Need help? Please email:
+            <a href="mailto:support@watchfulapp.example">support@watchfulapp.example</a>
+            <br />
+            (Replace this address with your real support email.)
+          </p>
+          <p>
+            When contacting support, please include your device model, iOS version, and a short description of the issue.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Privacy</h2>
+          <p>
+            Watchful uses Apple iCloud/CloudKit (Private Database) to sync logs between your devices (if enabled). Your data
+            stays in your iCloud account and is not public.
+          </p>
+          <p>
+            Privacy Policy:
+            <a href="https://ch-neural.github.io/watchful-privacy-policy/">Watchful Privacy Policy</a>
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Common Issues</h2>
+          <ul>
+            <li><strong>Not receiving notifications</strong>: Enable notifications in iOS Settings and confirm iCloud is connected.</li>
+            <li><strong>iCloud disconnected / CloudKit unavailable</strong>: Sign in to iCloud in system settings and try again later.</li>
+            <li><strong>No logs showing</strong>: Pull to refresh. If iCloud is temporarily unavailable, logs may not load.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Troubleshooting Steps</h2>
+          <ul>
+            <li>Restart the app.</li>
+            <li>Restart the device.</li>
+            <li>Check network connectivity (Wi‑Fi / Cellular).</li>
+            <li>Open <code>Settings → [Your Name] → iCloud</code> and confirm iCloud is signed in.</li>
+            <li>Open <code>Settings → Notifications → Watchful</code> and allow notifications.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Permissions</h2>
+          <ul>
+            <li><strong>Camera</strong>: required for detection.</li>
+            <li><strong>Microphone</strong>: required when recording video.</li>
+            <li><strong>Photos</strong>: used to save detection photos/videos (optional).</li>
+            <li><strong>Notifications</strong>: used to alert receiver devices (optional).</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Billing & Refunds</h2>
+          <p>
+            If you purchased something through the App Store, Apple handles billing and refunds.
+            Please refer to Apple’s refund instructions in your region.
+          </p>
+        </section>
+      </div>
+
+      <div class="footer">
+        © Watchful. This page is intended to be used as the App Store “Support URL”.
+      </div>
+    </div>
+  </body>
+</html>
+
+
